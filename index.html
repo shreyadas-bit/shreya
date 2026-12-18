@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clinical Research Lifecycle Explorer</title>
+    <link rel="stylesheet" href="./lifecycle-widget.css" />
+  </head>
+  <body>
+    <div id="lifecycle-root"></div>
+    <script type="module">
+      import { mountLifecycleWidget } from "./lifecycle-widget.js";
+      mountLifecycleWidget(document.getElementById("lifecycle-root"));
+    </script>
+  </body>
+</html>
